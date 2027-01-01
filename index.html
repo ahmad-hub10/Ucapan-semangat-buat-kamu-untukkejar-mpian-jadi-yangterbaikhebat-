@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0" />
+  <title>Ucapan Spesial — Nazwa Thnznia Adelia</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&family=Quicksand:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Layer efek ikon mengambang otomatis -->
+  <div id="floating-layer" aria-hidden="true"></div>
+
+  <!-- Halaman Kunci Sandi -->
+  <section id="lock-screen" class="screen active">
+    <div class="lock-card">
+      <div class="cat-badge float-slow">
+        <svg class="cat-nurse-svg" viewBox="0 0 160 150" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="Logo Kucing Perawat">
+          <circle cx="80" cy="82" r="60" fill="#E6F5F3" />
+          <path d="M56 34 C56 26, 62 22, 80 22 C98 22, 104 26, 104 34 L106 46 L54 46 Z" fill="#FFFFFF" stroke="#5AA7A0" stroke-width="2.5" stroke-linejoin="round" />
+          <rect x="76" y="27" width="8" height="14" rx="2" fill="#E58B9B" />
+          <rect x="73" y="30" width="14" height="8" rx="2" fill="#E58B9B" />
+          <path d="M46 62 L52 38 L70 54 Z" fill="#FFFFFF" stroke="#4D8F89" stroke-width="2.5" stroke-linejoin="round" />
+          <path d="M52 58 L55 44 L65 53 Z" fill="#F4C2CA" />
+          <path d="M114 62 L108 38 L90 54 Z" fill="#FFFFFF" stroke="#4D8F89" stroke-width="2.5" stroke-linejoin="round" />
+          <path d="M108 58 L105 44 L95 53 Z" fill="#F4C2CA" />
+          <ellipse cx="80" cy="82" rx="38" ry="32" fill="#FFFFFF" stroke="#4D8F89" stroke-width="2.5" />
+          <ellipse cx="56" cy="88" rx="7" ry="4.5" fill="#F6CDD4" opacity="0.85" />
+          <ellipse cx="104" cy="88" rx="7" ry="4.5" fill="#F6CDD4" opacity="0.85" />
+          <circle cx="64" cy="78" r="4.5" fill="#325956" />
+          <circle cx="65.5" cy="76.5" r="1.5" fill="#FFFFFF" />
+          <circle cx="96" cy="78" r="4.5" fill="#325956" />
+          <circle cx="97.5" cy="76.5" r="1.5" fill="#FFFFFF" />
+          <path d="M77 84 L83 84 L80 88 Z" fill="#E58B9B" />
+          <path d="M72 90 Q76 95 80 88 Q84 95 88 90" stroke="#325956" stroke-width="2" fill="none" stroke-linecap="round" />
+          <line x1="36" y1="81" x2="50" y2="83" stroke="#7FB5AF" stroke-width="2" stroke-linecap="round" />
+          <line x1="38" y1="88" x2="50" y2="87" stroke="#7FB5AF" stroke-width="2" stroke-linecap="round" />
+          <line x1="124" y1="81" x2="110" y2="83" stroke="#7FB5AF" stroke-width="2" stroke-linecap="round" />
+          <line x1="122" y1="88" x2="110" y2="87" stroke="#7FB5AF" stroke-width="2" stroke-linecap="round" />
+          <path d="M56 109 C56 125, 104 125, 104 109" stroke="#5AA7A0" stroke-width="4" fill="none" stroke-linecap="round" />
+          <line x1="80" y1="121" x2="80" y2="132" stroke="#5AA7A0" stroke-width="3.5" stroke-linecap="round" />
+          <circle cx="80" cy="135" r="6" fill="#E58B9B" stroke="#FFFFFF" stroke-width="2" />
+        </svg>
+      </div>
+
+      <span class="pill-tag">SMK Efarina • Keperawatan, Ketua OSIS & PTN</span>
+      <h1>Pesan Spesial Terkunci</h1>
+      <p class="subtitle">
+        Masukkan kata sandi lengkap untuk membuka ucapan dan kejutan kecil bertema keperawatan, OSIS, PTN & kucing lucu ini.
+      </p>
+
+      <form id="unlock-form" autocomplete="off">
+        <div class="input-group">
+          <input
+            type="text"
+            id="password-input"
+            placeholder="Ketik kata sandi di sini..."
+            aria-label="Kata sandi"
+          />
+        </div>
+        <p id="error-msg" class="error-msg" role="alert"></p>
+        <button type="submit" class="btn-primary">
+          <span>Buka Pesan</span>
+          <span aria-hidden="true">→</span>
+        </button>
+      </form>
+      <p class="hint">Petunjuk: Nama lengkap pemilik senyum manis yang suka kucing ✨</p>
+    </div>
+  </section>
+
+  <!-- Halaman Utama Ucapan -->
+  <main id="main-content" class="screen hidden">
+    <div class="container">
+      <!-- Header -->
+      <header class="hero-card reveal">
+        <div class="hero-top">
+          <div class="mini-logo">
+            <span class="dot pulse-dot"></span>
+            <span>SMK Efarina • Nursing, OSIS & Target PTN</span>
+          </div>
+          <button id="lock-again-btn" class="btn-ghost" title="Kunci kembali">🔒 Kunci</button>
+        </div>
+
+        <div class="hero-grid">
+          <div class="hero-text">
+            <div class="badges">
+              <span class="badge teal">🩺 Jurusan Keperawatan</span>
+              <span class="badge blush">⭐ Ketua OSIS</span>
+              <span class="badge mint">🎓 Target PTN Impian</span>
+              <span class="badge cream">🐾 Pecinta Kucing</span>
+            </div>
+            <h2>Selamat & Semangat, <span class="highlight">Nazwa Thnznia Adelia</span></h2>
+            <p class="hero-desc">
+              Halaman ucapan ini hadir sebagai bentuk selamat dan apresiasi untukmu—yang terus berproses di jurusan Keperawatan, mengemban amanah sebagai Ketua OSIS di SMK Efarina, sekaligus menatap langkah besar menuju PTN impian.
+            </p>
+          </div>
+          <div class="hero-mascot float-slow">
+            <svg class="cat-hero-svg" viewBox="0 0 180 180" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="Ilustrasi Kucing Medis">
+              <circle cx="90" cy="94" r="72" fill="#E9F6F4" />
+              <path d="M62 42 C62 32, 70 26, 90 26 C110 26, 118 32, 118 42 L120 55 L60 55 Z" fill="#FFFFFF" stroke="#4D8F89" stroke-width="2.5" stroke-linejoin="round" />
+              <rect x="85.5" y="32" width="9" height="16" rx="2" fill="#E58B9B" />
+              <rect x="82" y="35.5" width="16" height="9" rx="2" fill="#E58B9B" />
+              <path d="M50 74 L58 46 L78 65 Z" fill="#FFFFFF" stroke="#4D8F89" stroke-width="2.5" stroke-linejoin="round" />
+              <path d="M57 69 L61 53 L72 64 Z" fill="#F4C2CA" />
+              <path d="M130 74 L122 46 L102 65 Z" fill="#FFFFFF" stroke="#4D8F89" stroke-width="2.5" stroke-linejoin="round" />
+              <path d="M123 69 L119 53 L108 64 Z" fill="#F4C2CA" />
+              <path d="M48 158 C50 128, 130 128, 132 158" fill="#5AA7A0" stroke="#4D8F89" stroke-width="2.5" />
+              <path d="M74 132 L90 152 L106 132" fill="#FFFFFF" />
+              <ellipse cx="90" cy="96" rx="44" ry="38" fill="#FFFFFF" stroke="#4D8F89" stroke-width="2.5" />
+              <ellipse cx="62" cy="103" rx="8" ry="5" fill="#F6CDD4" />
+              <ellipse cx="118" cy="103" rx="8" ry="5" fill="#F6CDD4" />
+              <path d="M64 92 Q71 84 78 92" stroke="#325956" stroke-width="3" fill="none" stroke-linecap="round" />
+              <path d="M102 92 Q109 84 116 92" stroke="#325956" stroke-width="3" fill="none" stroke-linecap="round" />
+              <path d="M86 98 L94 98 L90 103 Z" fill="#E58B9B" />
+              <path d="M81 106 Q85.5 112 90 104 Q94.5 112 99 106" stroke="#325956" stroke-width="2.2" fill="none" stroke-linecap="round" />
+              <path d="M66 130 C66 146, 114 146, 114 130" stroke="#E58B9B" stroke-width="4" fill="none" stroke-linecap="round" />
+              <circle cx="90" cy="148" r="6" fill="#FFFFFF" stroke="#4D8F89" stroke-width="2.5" />
+            </svg>
+          </div>
+        </div>
+      </header>
+
+      <!-- Garis ECG Animasi ke Paw -->
+      <div class="ecg-divider" aria-hidden="true">
+        <svg viewBox="0 0 600 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M0 24 L210 24 L228 12 L244 38 L262 6 L278 40 L294 24 L370 24" stroke="#5AA7A0" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" class="ecg-line" />
+          <g class="paw-pulse">
+            <circle cx="395" cy="24" r="5" fill="#E58B9B" />
+            <circle cx="386" cy="15" r="2.6" fill="#E58B9B" />
+            <circle cx="395" cy="12" r="2.6" fill="#E58B9B" />
+            <circle cx="404" cy="15" r="2.6" fill="#E58B9B" />
+          </g>
+          <path d="M420 24 L600 24" stroke="#5AA7A0" stroke-width="2.5" stroke-linecap="round" opacity="0.5" />
+        </svg>
+      </div>
+
+      <!-- Kartu Ucapan Utama -->
+      <section class="message-card reveal">
+        <h3>🎉 Ucapan Selamat & Semangat Untukmu</h3>
+        <p>
+          Selamat atas setiap langkah dan pencapaian yang sudah kamu raih sejauh ini. Menjadi siswi <strong>Jurusan Keperawatan</strong> yang belajar peduli dan teliti, sekaligus dipercaya sebagai <strong>Ketua OSIS di SMK Efarina</strong>, tentu bukan perjalanan yang ringan.
+        </p>
+        <p>
+          Di tengah kesibukan itu, kamu juga sedang menyiapkan diri untuk melangkah ke jenjang berikutnya: <strong>meraih PTN yang kamu inginkan</strong>. Semoga setiap usaha, doa, dan latihanmu berbuah manis—kelak bisa diterima di PTN impian dan membuka jalan menuju cita-citamu.
+        </p>
+        <p class="closing-note">
+          Selamat berjuang dan selamat melangkah maju, Nazwa Thnznia Adelia. Tetap jaga kesehatan dan semangatnya ya!
+        </p>
+      </section>
+
+      <!-- Flip Cards Apresiasi -->
+      <section class="cards-section reveal">
+        <h3 class="section-title">Sentuh Kartu untuk Membuka Ucapan Selamat & Apresiasi 🐾</h3>
+        <div class="flip-grid">
+          <div class="flip-card" tabindex="0">
+            <div class="flip-inner">
+              <div class="flip-front">
+                <span class="icon">🩺</span>
+                <h4>Jurusan Keperawatan</h4>
+                <p>Klik untuk buka</p>
+              </div>
+              <div class="flip-back">
+                <p>Selamat belajar merawat dengan hati dan ketelitian. Ilmu keperawatan yang kamu tekuni adalah bekal berharga.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="flip-card" tabindex="0">
+            <div class="flip-inner">
+              <div class="flip-front">
+                <span class="icon">⭐</span>
+                <h4>Ketua OSIS SMK Efarina</h4>
+                <p>Klik untuk buka</p>
+              </div>
+              <div class="flip-back">
+                <p>Selamat mengemban amanah kepemimpinan dengan empati dan tanggung jawab. Setiap prosesnya membentuk karaktermu.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="flip-card" tabindex="0">
+            <div class="flip-inner">
+              <div class="flip-front">
+                <span class="icon">🎓</span>
+                <h4>Keterima di PTN Impian</h4>
+                <p>Klik untuk buka</p>
+              </div>
+              <div class="flip-back">
+                <p>Semoga langkahmu menuju PTN yang kamu inginkan dimudahkan dan dilancarkan, sampai waktunya tiba kamu bisa bangga dengan hasilnya.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Tombol Interaktif Elus Kucing -->
+      <section class="pet-section reveal">
+        <button id="pet-cat-btn" class="btn-pet">
+          <span>🐾 Elus Kucing & Kirim Ucapan Selamat</span>
+        </button>
+        <p id="pet-counter" class="pet-counter">Ucapan & semangat terkirim: <strong>0</strong> kali</p>
+      </section>
+
+      <footer class="footer">
+        <p>Dibuat khusus untuk <strong>Nazwa Thnznia Adelia</strong> • SMK Efarina • Keperawatan, Ketua OSIS & PTN Impian</p>
+      </footer>
+    </div>
+  </main>
+
+  <script src="java.js"></script>
+</body>
+</html>
