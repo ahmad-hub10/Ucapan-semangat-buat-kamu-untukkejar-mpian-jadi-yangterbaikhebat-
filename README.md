@@ -1,1 +1,0 @@
-# Ucapan-semangat-buat-kamu-untukkejar-mpian-jadi-yangterbaikhebat-
